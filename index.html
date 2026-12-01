@@ -131,18 +131,21 @@ button,a{font-family:inherit}
 .hero{position:relative;z-index:1;padding:36px 0 28px;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
 .h-service{
-  font-size:clamp(30px, 4.6vw, 58px);
-  font-weight:800;letter-spacing:-.04em;line-height:1.18;
-  color:var(--green-ink);
-  margin-bottom:10px;
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:.08em;
+  line-height:1.45;
+  color:var(--green);
+  margin:0 0 14px;
 }
 h1{
   font-size:clamp(24px, 3.2vw, 40px);
   font-weight:700;letter-spacing:-.03em;line-height:1.3;
   color:var(--text);
-  margin-bottom:22px;
+  margin-bottom:10px;
 }
 .hero-copy p{color:var(--text-2);margin-bottom:14px;max-width:36em}
+.hero-copy .h-service{color:var(--green);max-width:none}
 .hero-copy .micro{margin-top:8px;margin-bottom:0}
 .hero-copy .lead{font-size:18px;color:var(--text);font-weight:600}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:26px}
@@ -562,8 +565,7 @@ footer .brand img{height:32px}
   .menu-btn{width:40px;height:40px;flex:0 0 40px;margin-left:0}
   .btn-nav{padding:8px 8px;font-size:12.5px;font-weight:800;min-height:44px;margin-left:8px;flex:1 1 auto;min-width:0;max-width:none;width:auto}
   .hero{padding:18px 0 20px}
-  .h-service{font-size:32px}
-  h1{font-size:24px;margin-bottom:16px}
+  h1{font-size:24px;margin-bottom:8px}
   .hero-copy .lead{font-size:16.5px}
   .section{padding:64px 0}
   h2{font-size:28px}
@@ -581,7 +583,6 @@ footer .brand img{height:32px}
   .bar-val{font-size:14px}
   .bar-fill{max-width:58px}
   .bar-lab,.bar-lab b{font-size:11.5px}
-  .h-service{font-size:34px}
   .visual-cap{font-size:13px}
   .roadmap-card{padding:16px 14px 14px}
   .rm-body strong{font-size:16px}
@@ -663,8 +664,8 @@ footer .brand img{height:32px}
   <section class="hero" id="top">
     <div class="wrap hero-grid">
       <div class="hero-copy reveal">
-        <p class="h-service">코인·토큰 프로젝트 제작 지원</p>
         <h1>당신의 아이디어를<br>블록체인 비즈니스로</h1>
+        <p class="h-service">코인·토큰 프로젝트 제작 지원</p>
         <p class="lead">세상을 변화시킬 참신한 아이디어를 기다립니다.</p>
         <p>크립토 매거진은 사업성과 성장 가능성을 갖춘 스타트업 및 기업을 대상으로 블록체인 네트워크 구축부터 토큰 생태계 설계, 법률 검토, 마케팅, 거래소 상장 준비까지 프로젝트 전 과정을 지원합니다.</p>
         <p>아이디어가 실제 사업으로 연결되고, 지속 가능한 블록체인 생태계로 성장할 수 있도록 기획부터 상장 준비까지 함께합니다.</p>
